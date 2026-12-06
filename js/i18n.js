@@ -32,6 +32,7 @@
         abaiReviewRepo: "View abai_review repository on GitHub (opens in a new tab)",
         emailLink: "Send email to e_abdrakhmanov@kbtu.kz",
         backToTop: "Back to top",
+        langAnnounced: "Language switched to English",
       },
       nav: {
         home: "Home",
@@ -171,9 +172,9 @@
 
     ru: {
       meta: {
-        title: "Елмурад Абдрахманов — Студент программной инженерии",
+        title: "Элмурад Абдрахманов — Студент программной инженерии",
         description:
-          "Личный сайт-портфолио Елмурада Абдрахманова, студента 3-го курса КБТУ по специальности «Вычислительная техника и программное обеспечение».",
+          "Личный сайт-портфолио Элмурада Абдрахманова, студента 3-го курса КБТУ по специальности «Вычислительная техника и программное обеспечение».",
       },
       a11y: {
         skipToContent: "Перейти к основному содержанию",
@@ -182,14 +183,15 @@
         langSwitcher: "Выбор языка интерфейса",
         openMenu: "Открыть меню навигации",
         closeMenu: "Закрыть меню навигации",
-        homeLink: "Елмурад Абдрахманов — наверх",
+        homeLink: "Элмурад Абдрахманов — наверх",
         langEn: "Переключить язык на английский",
         langRu: "Переключить язык на русский",
         langKk: "Переключить язык на казахский",
-        githubProfile: "Открыть профиль Елмурада Абдрахманова на GitHub (в новой вкладке)",
+        githubProfile: "Открыть профиль Элмурада Абдрахманова на GitHub (в новой вкладке)",
         abaiReviewRepo: "Открыть репозиторий abai_review на GitHub (в новой вкладке)",
         emailLink: "Написать письмо на e_abdrakhmanov@kbtu.kz",
         backToTop: "Наверх",
+        langAnnounced: "Язык изменён на русский",
       },
       nav: {
         home: "Главная",
@@ -202,7 +204,7 @@
       },
       hero: {
         eyebrow: "КБТУ · Вычислительная техника и ПО · 3 курс",
-        name: "Елмурад Абдрахманов",
+        name: "Элмурад Абдрахманов",
         tagline:
           "Студент 3-го курса специальности «Вычислительная техника и программное обеспечение» в Казахстанско-Британском техническом университете (КБТУ).",
         bio: "Интересуюсь программной инженерией, бэкенд-системами и full-stack разработкой — проектирую надёжные сервисы, чистую архитектуру и практичные веб-приложения.",
@@ -321,7 +323,7 @@
           "Этот статический сайт не собирает персональные данные, не использует отслеживающие cookie или аналитику и сохраняет локально в localStorage только выбранный язык интерфейса.",
       },
       footer: {
-        copyright: "© 2026 Елмурад Абдрахманов",
+        copyright: "© 2026 Элмурад Абдрахманов",
         note: "Статический HTML, Tailwind CSS и Vanilla JS",
         top: "Наверх",
       },
@@ -329,9 +331,9 @@
 
     kk: {
       meta: {
-        title: "Елмұрад Абдрахманов — Бағдарламалық инженерия студенті",
+        title: "Элмурад Абдрахманов — Бағдарламалық инженерия студенті",
         description:
-          "ҚБТУ «Есептеу техникасы және бағдарламалық қамтамасыз ету» мамандығының 3-курс студенті Елмұрад Абдрахмановтың жеке портфолио сайты.",
+          "ҚБТУ «Есептеу техникасы және бағдарламалық қамтамасыз ету» мамандығының 3-курс студенті Элмурад Абдрахмановтың жеке портфолио сайты.",
       },
       a11y: {
         skipToContent: "Негізгі мазмұнға өту",
@@ -340,14 +342,15 @@
         langSwitcher: "Интерфейс тілін таңдау",
         openMenu: "Навигация мәзірін ашу",
         closeMenu: "Навигация мәзірін жабу",
-        homeLink: "Елмұрад Абдрахманов — жоғарыға",
+        homeLink: "Элмурад Абдрахманов — жоғарыға",
         langEn: "Тілді ағылшыншаға ауыстыру",
         langRu: "Тілді орысшаға ауыстыру",
         langKk: "Тілді қазақшаға ауыстыру",
-        githubProfile: "Елмұрад Абдрахмановтың GitHub профилін ашу (жаңа қойындыда)",
+        githubProfile: "Элмурад Абдрахмановтың GitHub профилін ашу (жаңа қойындыда)",
         abaiReviewRepo: "GitHub-тағы abai_review репозиторийін ашу (жаңа қойындыда)",
         emailLink: "e_abdrakhmanov@kbtu.kz поштасына хат жазу",
         backToTop: "Жоғарыға",
+        langAnnounced: "Тіл қазақшаға ауыстырылды",
       },
       nav: {
         home: "Басты бет",
@@ -360,10 +363,10 @@
       },
       hero: {
         eyebrow: "ҚБТУ · Есептеу техникасы және БҚ · 3-курс",
-        name: "Елмұрад Абдрахманов",
+        name: "Элмурад Абдрахманов",
         tagline:
           "Қазақстан-Британ техникалық университетінің (ҚБТУ) «Есептеу техникасы және бағдарламалық қамтамасыз ету» мамандығының 3-курс студенті.",
-        bio: "Бағдарламалық инженерия, бэкенд жүйелері және full-stack әзірлеу бағыттарына қызығамын — сенімді сервистер, таза архитектура және пайдалы веб-қосымшалар құрастырамын.",
+        bio: "Бағдарламалық инженерия, бэкенд жүйелері және full-stack бағдарламалау бағыттарына қызығамын — сенімді сервистер, таза архитектура және пайдалы веб-қосымшалар құрастырамын.",
         ctaProjects: "Жобаларды көру",
         ctaContact: "Байланысу",
         ctaGithub: "GitHub",
@@ -374,13 +377,13 @@
         institutionsHeading: "Оқу орындары",
         kbtuName: "Қазақстан-Британ техникалық университеті (ҚБТУ)",
         kbtuDegree: "Бакалавриат, «Есептеу техникасы және бағдарламалық қамтамасыз ету» · 3-курс",
-        kbtuPeriod: "2024–қазіргі уақытқа дейін",
+        kbtuPeriod: "2024–қазір",
         kbtuLocation: "Алматы, Қазақстан",
         darynName: "«Дарын» мамандандырылған мектебі (КММ)",
         darynDegree: "Орта білім",
         darynPeriod: "2013–2024",
         darynLocation: "Кентау, Түркістан облысы",
-        coursesHeading: "Аяқталған пәндер",
+        coursesHeading: "Өтілген пәндер",
         coursesNote: "ҚБТУ-да оқылған информатика және бағдарламалық инженерия бойынша негізгі пәндер.",
         courses: {
           csci2105Title: "Алгоритмдер және деректер құрылымдары",
@@ -395,7 +398,7 @@
           csci2104Title: "Деректер қоры",
           csci2104Desc:
             "Реляциялық деректерді модельдеу, нормалау, SQL сұраныстарын жазу, индекстеу, транзакциялар және параллельдікті басқару негіздері.",
-          inft2205Title: "Веб-әзірлеу",
+          inft2205Title: "Веб-бағдарламалау",
           inft2205Desc:
             "Семантикалық HTML, бейімделгіш CSS, клиенттік JavaScript және серверлік HTTP сервистерін қамтитын full-stack веб-қосымшалар негіздері.",
           csci1102Title: "Дискретті құрылымдар",
@@ -410,7 +413,7 @@
         sectionLabel: "02 / Таңдаулы жобалар",
         heading: "Жобалар",
         publicBadge: "Ашық репозиторий",
-        privateBadge: "Жеке репозиторий",
+        privateBadge: "Жабық репозиторий",
         viewGithub: "GitHub-та көру",
         stackLabel: "Технологиялар стегі",
         architectureLabel: "5 деңгейлі жүйе архитектурасы",
@@ -420,14 +423,14 @@
         auCopyTitle: "AU Copy",
         auCopyDesc:
           "Құжаттарды автоматты түрлендіру, қолма-қолсыз төлем интеграциясы және бұлттық әкімшілендіруі бар өзіне-өзі қызмет көрсететін басып шығару киоскісі экожүйесі.",
-        auCopyPrivateNote: "Бастапқы код жеке репозиторийда орналасқан.",
+        auCopyPrivateNote: "Бастапқы код жабық репозиторийде орналасқан.",
         auLayers: {
           frontendTitle: "Киоск фронтенді",
           frontendStack: "React, Vite, Tailwind CSS, PDF.js (Chrome/Edge --kiosk режимі)",
           localBackendTitle: "Жергілікті киоск бэкенді (Windows)",
           localBackendStack:
             "Python 3, FastAPI, Uvicorn, Pydantic, pypdf, Pillow, Ghostscript, Kaspi Smart POS API v2 (QR және карта төлемдері)",
-          cloudHubTitle: "Бұлтты хаб және веб-әкімшілік (Linux VPS)",
+          cloudHubTitle: "Бұлтты хаб және веб-әкімшілендіру (Linux VPS)",
           cloudHubStack:
             "Python 3.12, FastAPI, SQLite (WAL), Vanilla HTML/CSS/JS, RBAC авторизациясы (PBKDF2-HMAC-SHA256), Telegram Bot API хабарламалары",
           conversionTitle: "Құжаттарды түрлендіру және боттар",
@@ -446,7 +449,7 @@
         olympiadDesc:
           "Жоғары сыныптарда үш жыл қатарынан облыстық алгоритмдік бағдарламалау олимпиадасында бірінші орын алдым.",
         hobbiesHeading: "Хобби және қызығушылықтар",
-        hobbiesIntro: "Оқу мен бағдарламалаудан бос уақытымда мыналармен айналысамын:",
+        hobbiesIntro: "Оқу мен бағдарламалаудан бос уақытымда ұнататындарым:",
         hobbyBasketball: "Баскетбол",
         hobbyFootball: "Футбол",
         hobbyGames: "Видеоойындар",
@@ -479,7 +482,7 @@
           "Бұл статикалық веб-сайт жеке деректерді жинамайды, бақылау cookie файлдарын немесе аналитиканы қолданбайды және тек таңдалған тілді localStorage ішінде жергілікті сақтайды.",
       },
       footer: {
-        copyright: "© 2026 Елмұрад Абдрахманов",
+        copyright: "© 2026 Элмурад Абдрахманов",
         note: "Статикалық HTML, Tailwind CSS және Vanilla JS",
         top: "Жоғарыға",
       },
@@ -531,9 +534,11 @@
   /**
    * Switch the page display language in place without reload or scroll jump.
    * Persists the choice in localStorage under "preferred_lang".
+   * Pass { announce: false } on initial page load to avoid an unprompted live-region announcement.
    */
-  function setLanguage(langCode) {
+  function setLanguage(langCode, options) {
     const lang = normalizeLang(langCode);
+    const shouldAnnounce = !options || options.announce !== false;
 
     try {
       global.localStorage.setItem(STORAGE_KEY, lang);
@@ -578,6 +583,21 @@
       btn.setAttribute("aria-pressed", isActive ? "true" : "false");
       btn.classList.toggle("is-active", isActive);
     });
+
+    if (shouldAnnounce) {
+      const liveRegion = document.getElementById("lang-status");
+      const announcement = getTranslation(lang, "a11y.langAnnounced");
+      if (liveRegion && typeof announcement === "string") {
+        liveRegion.textContent = "";
+        if (typeof global.requestAnimationFrame === "function") {
+          global.requestAnimationFrame(function () {
+            liveRegion.textContent = announcement;
+          });
+        } else {
+          liveRegion.textContent = announcement;
+        }
+      }
+    }
 
     return lang;
   }

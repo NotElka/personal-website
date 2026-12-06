@@ -12,14 +12,14 @@
     }
 
     const initialLang = window.I18N.getInitialLanguage();
-    window.setLanguage(initialLang);
+    window.setLanguage(initialLang, { announce: false });
 
     const langButtons = document.querySelectorAll("[data-lang]");
     langButtons.forEach(function (button) {
       button.addEventListener("click", function () {
         const targetLang = button.getAttribute("data-lang");
         if (targetLang) {
-          window.setLanguage(targetLang);
+          window.setLanguage(targetLang, { announce: true });
         }
       });
     });

@@ -25,6 +25,9 @@
   <!-- Skip to Content Link -->
   <a href="#main-content" class="skip-link" data-i18n="a11y.skipToContent">Skip to main content</a>
 
+  <!-- Visually Hidden Live Region for Language Change Announcements -->
+  <div id="lang-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
   <!-- Sticky Header -->
   <header id="site-header" class="site-header sticky top-0 z-40 h-16 bg-white/95 backdrop-blur-sm border-b border-slate-200">
     <div class="max-w-4xl mx-auto h-full px-4 sm:px-6 flex items-center justify-between gap-3">
@@ -35,7 +38,7 @@
         data-i18n-aria="a11y.homeLink"
         aria-label="Elmurad Abdrakhmanov — back to top"
       >
-        <span class="font-mono text-xs font-medium text-blue-700 bg-blue-50 border border-blue-200/80 rounded px-1.5 py-0.5">EA</span>
+        <span class="font-mono text-xs font-medium text-blue-700 bg-blue-50 border border-blue-200/80 rounded px-1.5 py-0.5" aria-hidden="true">EA</span>
         <span class="hidden sm:inline" data-i18n="hero.name">Elmurad Abdrakhmanov</span>
       </a>
 
@@ -113,11 +116,14 @@
   <!-- Accessible Mobile Navigation Drawer -->
   <aside
     id="mobile-menu"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="mobile-menu-title"
     class="mobile-drawer fixed top-0 right-0 bottom-0 z-50 w-72 max-w-[85vw] bg-white border-l border-slate-200 shadow-xl flex flex-col md:hidden"
     aria-hidden="true"
   >
     <div class="h-16 px-5 border-b border-slate-200 flex items-center justify-between">
-      <span class="font-mono text-xs uppercase tracking-wider text-slate-500" data-i18n="nav.menuTitle">Navigation</span>
+      <span id="mobile-menu-title" class="font-mono text-xs uppercase tracking-wider text-slate-500" data-i18n="nav.menuTitle">Navigation</span>
       <button
         id="mobile-menu-close"
         type="button"
