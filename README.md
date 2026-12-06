@@ -10,10 +10,10 @@ Personal portfolio website built for **KBTU Software Engineering TSIS #01 ("Vibe
 
 ## Features
 
-- **Zero-Build Static Architecture:** Semantic HTML5, Tailwind CSS via CDN, custom CSS, and modular Vanilla JavaScript (`js/i18n.js`, `js/app.js`). No build tools, npm, frameworks, PHP, or backend required.
-- **Trilingual UI (`EN | RU | KZ`):** Instant in-place language switching via `setLanguage(langCode)` without page reload or losing scroll position. Persists the selected language locally in `localStorage` under `preferred_lang`.
-- **Responsive & Accessible:** Adapts cleanly across mobile (`360px`/`375px`), tablet (`768px`), and desktop (`1280px+`) viewports, featuring a skip-to-content link, WCAG AA contrast, keyboard-accessible controls, an accessible mobile drawer menu, and `@media (prefers-reduced-motion: reduce)` support.
-- **Privacy-First:** No personal identifiers beyond university email and public GitHub, no grades or GPA, no private repository links, no analytics, and no tracking cookies.
+- **Zero-Build Static Architecture:** Semantic HTML5, Tailwind CSS via Play CDN, custom CSS (including a lightweight CSS-only hero background accent), and modular Vanilla JavaScript (`js/i18n.js`, `js/app.js`). No build tools, npm, frameworks, PHP, or backend required.
+- **Trilingual UI (`EN | RU | KZ`):** Instant in-place language switching via `setLanguage(langCode, options)` without page reload or losing scroll position, with `aria-live="polite"` status announcements (`#lang-status`) on explicit user switches. Persists the selected language locally in `localStorage` under `preferred_lang`.
+- **Responsive & Accessible:** Adapts cleanly across mobile (`360px`/`375px`), tablet (`768px`), and desktop (`1280px+`) viewports, featuring a skip-to-content link (`tabindex="-1"` on `<main>`), WCAG AA contrast, keyboard-accessible controls, a modal mobile drawer menu with `Tab`/`Shift+Tab` focus trapping and background `inert` handling, and `@media (prefers-reduced-motion: reduce)` support.
+- **Privacy & Security Trade-Offs:** No personal identifiers beyond university email and public GitHub, no grades or GPA, no private repository links, no analytics, and no tracking cookies. Uses `<meta name="referrer" content="strict-origin-when-cross-origin">`. The unpinned Tailwind Play CDN script is an intentional zero-build trade-off for free static hosting on InfinityFree, and a restrictive meta-CSP is omitted to avoid breaking InfinityFree's anti-bot challenge or Tailwind CDN's runtime style injection.
 
 ---
 

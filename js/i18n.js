@@ -9,6 +9,7 @@
   const STORAGE_KEY = "preferred_lang";
   const SUPPORTED_LANGS = ["en", "ru", "kk"];
   const DEFAULT_LANG = "en";
+  let announceRafId = null;
 
   const TRANSLATIONS = {
     en: {
@@ -588,10 +589,18 @@
       const liveRegion = document.getElementById("lang-status");
       const announcement = getTranslation(lang, "a11y.langAnnounced");
       if (liveRegion && typeof announcement === "string") {
+        if (
+          announceRafId !== null &&
+          typeof global.cancelAnimationFrame === "function"
+        ) {
+          global.cancelAnimationFrame(announceRafId);
+          announceRafId = null;
+        }
         liveRegion.textContent = "";
         if (typeof global.requestAnimationFrame === "function") {
-          global.requestAnimationFrame(function () {
+          announceRafId = global.requestAnimationFrame(function () {
             liveRegion.textContent = announcement;
+            announceRafId = null;
           });
         } else {
           liveRegion.textContent = announcement;

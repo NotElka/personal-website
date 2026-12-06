@@ -48,9 +48,12 @@ Visit `http://localhost:8000` and test desktop (`1280px+`), tablet (`768px`), an
 
 - **HTML:**
   - Maintain logical heading hierarchy (`h1` -> `h2` -> `h3` -> `h4`).
+  - Include `<meta name="referrer" content="strict-origin-when-cross-origin">`; avoid restrictive `<meta http-equiv="Content-Security-Policy">` tags that conflict with InfinityFree anti-bot scripts or Tailwind Play CDN runtime styles.
+  - Keep `tabindex="-1"` on `<main id="main-content">` so the skip-to-content link moves keyboard focus reliably.
+  - Keep the visually hidden `#lang-status` live region (`role="status" aria-live="polite" aria-atomic="true"`) for language-switch announcements.
   - All decorative inline SVGs must include `aria-hidden="true"`.
   - External links must include `target="_blank" rel="noopener noreferrer"`.
-  - Mobile drawer button must maintain `aria-expanded` and `aria-controls="mobile-menu"`.
+  - Mobile drawer (`#mobile-menu`) must use `role="dialog" aria-modal="true" aria-labelledby="mobile-menu-title"`, trap `Tab`/`Shift+Tab` focus while open, and toggle `inert` on `<header>`, `<main>`, and `<footer>`; its toggle button must maintain `aria-expanded` and `aria-controls="mobile-menu"`.
   - Language switcher buttons must maintain `data-lang="en|ru|kk"` and `aria-pressed="true|false"`.
 - **CSS:**
   - Keep custom styles minimal and complementary to Tailwind utility classes.
@@ -64,7 +67,7 @@ Visit `http://localhost:8000` and test desktop (`1280px+`), tablet (`768px`), an
   - Separate all user-visible strings from HTML via `[data-i18n]` and `[data-i18n-aria]`.
   - Use the exact `localStorage` key `preferred_lang`.
   - Keep identical key structures across `en`, `ru`, and `kk`. Never leave untranslated keys or fallback placeholders.
-  - Ensure `<html lang="...">` updates to `en`, `ru`, or `kk`, and `<title>` + `<meta name="description">` update alongside DOM text.
+  - `setLanguage(langCode, options)` updates `<html lang="...">`, `<title>`, `<meta name="description">`, DOM text/ARIA labels, and announces changes to `#lang-status` unless `{ announce: false }` is passed (used on initial page load).
 
 ---
 

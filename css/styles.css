@@ -84,6 +84,12 @@ button:focus-visible,
   border-radius: 0.25rem;
 }
 
+/* Suppress focus ring on programmatic landmark/section focus for pointer users */
+main:focus:not(:focus-visible),
+section[id]:focus:not(:focus-visible) {
+  outline: none;
+}
+
 /* Sticky header elevated state on scroll */
 .site-header {
   transition: box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
