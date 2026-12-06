@@ -1,0 +1,14 @@
+flowchart TB
+    Browser["Visitor Browser (Desktop / Mobile)"] -->|"HTTPS GET"| Host["InfinityFree Hosting (htdocs/)"]
+    subgraph StaticApp["Personal Website Bundle"]
+        HTML["index.html (Semantic Landmarks)"]
+        CSS["styles.css + Tailwind CSS"]
+        JS["app.js (Nav, Mobile Menu, Scroll Reveal)"]
+        I18N["i18n.js (KZ / RU / EN Dictionaries)"]
+    end
+    Host --> StaticApp
+    JS --> I18N
+    HTML --> CSS
+    HTML --> JS
+    Browser -.->|"External Links"| GitHub["GitHub (NotElka / abai_review)"]
+    Browser -.->|"mailto:"| Email["KBTU Email Client"]

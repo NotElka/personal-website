@@ -1,0 +1,13 @@
+sequenceDiagram
+    actor Visitor
+    participant UI as Header Language Switcher
+    participant I18N as i18n.js Controller
+    participant Store as browser localStorage
+    participant DOM as Document DOM
+
+    Visitor->>UI: Click language button (KZ / RU / EN)
+    UI->>I18N: setLanguage(langCode)
+    I18N->>Store: save("preferred_lang", langCode)
+    I18N->>DOM: Update <html lang="langCode"> & <title>
+    I18N->>DOM: Replace all [data-i18n] & [data-i18n-aria] text
+    DOM-->>Visitor: Render updated language in place (no reload)
