@@ -171,14 +171,37 @@ button:focus-visible,
   transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), visibility 0s linear 0s;
 }
 
-/* Subtle card hover elevation */
+/* Subtle lightweight hero background accent (CSS-only, zero images) */
+.hero-surface {
+  position: relative;
+  background-image:
+    radial-gradient(ellipse 75% 55% at 50% -10%, rgba(29, 78, 216, 0.07), transparent 70%),
+    radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 100% 100%, 22px 22px;
+  background-position: 0 0, 0 0;
+}
+
+/* Subtle card hover elevation & refined accent border */
 .surface-card {
-  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
 }
 
 .surface-card:hover {
-  border-color: #cbd5e1;
-  box-shadow: 0 4px 16px -4px rgba(15, 23, 42, 0.06);
+  border-color: #bfdbfe;
+  box-shadow: 0 6px 20px -6px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(29, 78, 216, 0.05);
+  transform: translateY(-1px);
+}
+
+/* Course & architecture layer micro-refinements */
+.layer-item {
+  border-left: 2px solid #bfdbfe;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
+}
+
+.layer-item:hover {
+  border-left-color: var(--color-accent);
+  background-color: #f8fafc;
 }
 
 /* Progressive-enhancement scroll-reveal animations */
@@ -207,9 +230,14 @@ button:focus-visible,
   .mobile-drawer-backdrop,
   .mobile-drawer,
   .surface-card,
+  .layer-item,
   .js-reveal-ready .reveal {
     transition: none !important;
     animation: none !important;
+  }
+
+  .surface-card:hover {
+    transform: none !important;
   }
 
   .js-reveal-ready .reveal {
